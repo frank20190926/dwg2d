@@ -1,5 +1,5 @@
 // Single source for the contact address: every mailto link and visible address follows this.
-const CONTACT_EMAIL = "suiyi2019926@gmail.com";
+const CONTACT_EMAIL = "frank@dwg2d.com";
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
